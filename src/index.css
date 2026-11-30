@@ -766,7 +766,7 @@ button.ghost, .nav-arrow, .text-button {
 .cap { margin: .15rem 0 0; color: var(--ink); font-size: .88rem; }
 .closing { min-height: 300px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .8rem; padding: 1rem; }
 .solo { cursor: default; margin: 1rem 0; }
-/* Twelve photos build the lobes and taper of a heart-shaped collage. */
+/* Fourteen photos build the lobes and taper of a heart-shaped collage. */
 .heart-canvas {
   width: min(680px, 100%);
   display: grid;
@@ -791,19 +791,23 @@ button.ghost, .nav-arrow, .text-button {
 .heart-photo:nth-child(3) { grid-column: 15 / span 4; grid-row: 1; }
 .heart-photo:nth-child(4) { grid-column: 19 / span 4; grid-row: 1; }
 .heart-photo:nth-child(5) { grid-column: 1 / span 6; grid-row: 2; }
-.heart-photo:nth-child(6) { grid-column: 7 / span 12; grid-row: 2 / span 2; }
-.heart-photo:nth-child(7) { grid-column: 19 / span 6; grid-row: 2; }
-.heart-photo:nth-child(8) { grid-column: 1 / span 6; grid-row: 3; }
-.heart-photo:nth-child(9) { grid-column: 19 / span 6; grid-row: 3; }
-.heart-photo:nth-child(10) { grid-column: 7 / span 6; grid-row: 4; }
-.heart-photo:nth-child(11) { grid-column: 13 / span 6; grid-row: 4; }
-.heart-photo:nth-child(12) { grid-column: 10 / span 6; grid-row: 5; }
+.heart-photo:nth-child(6) { grid-column: 7 / span 6; grid-row: 2; }
+.heart-photo:nth-child(7) { grid-column: 13 / span 6; grid-row: 2; }
+.heart-photo:nth-child(8) { grid-column: 19 / span 6; grid-row: 2; }
+.heart-photo:nth-child(9) { grid-column: 1 / span 6; grid-row: 3; }
+.heart-photo:nth-child(10) { grid-column: 7 / span 12; grid-row: 3; }
+.heart-photo:nth-child(11) { grid-column: 19 / span 6; grid-row: 3; }
+.heart-photo:nth-child(12) { grid-column: 4 / span 6; grid-row: 4; }
+.heart-photo:nth-child(13) { grid-column: 16 / span 6; grid-row: 4; }
+.heart-photo:nth-child(14) { grid-column: 10 / span 6; grid-row: 4 / span 2; }
 
 .heart-photo-inner {
   position: relative;
   aspect-ratio: 1;
   transition: transform 180ms ease;
 }
+.heart-photo:nth-child(10) .heart-photo-inner { aspect-ratio: 2 / 1; }
+.heart-photo:nth-child(14) .heart-photo-inner { aspect-ratio: 1 / 2; }
 .heart-photo:nth-child(odd) .heart-photo-inner { transform: rotate(-1.5deg); }
 .heart-photo:nth-child(even) .heart-photo-inner { transform: rotate(1.5deg); }
 .heart-photo:hover { z-index: 2; }

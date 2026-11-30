@@ -62,7 +62,7 @@ export default function FuturePage({ back }) {
               </p>
               <p>
                 Ada satu doa yang selalu ingin aku titipkan kepada Allah. Jika
-                memang aku adalah pasangan terbaik untuk Alvi, ya Allah, tolong
+                memang aku adalah pasangan terbaik untuk Alvi, tolong
                 jaga hati kami berdua. Lancarkanlah segala urusan kami, mudahkan
                 setiap langkah yang sedang dan akan kami lalui.
               </p>
@@ -81,7 +81,7 @@ export default function FuturePage({ back }) {
               </p>
               <p>
                 Dan jika suatu hari nanti kita membaca kembali halaman ini,
-                semoga kita masih bersama, dengan senyum yang sama, cinta yang
+                semoga kita masih bersama, dengan senyum yang sama, perasaan yang
                 semakin dewasa, serta lebih banyak cerita yang telah kita lalui
                 berdua.
               </p>
@@ -98,7 +98,7 @@ export default function FuturePage({ back }) {
       </section>
 
       <p className="chapter-editor-note">
-        Simpan halaman ini sebagai pengingat untuk semua cerita yang masih menanti.
+        Halaman ini sebagai pengingat untuk semua cerita yang masih menanti.
       </p>
       <button type="button" className="back-menu-btn" onClick={back}>
         Kembali ke Daftar Isi

@@ -12,4 +12,6 @@ export const support = [
   { src: '/images/support/pic10.webp', caption: 'Isi caption foto kesepuluh.' },
   { src: '/images/support/pic11.jpg', caption: 'Isi caption foto kesebelas.' },
   { src: '/images/support/pic12.jpg', caption: 'Isi caption foto kedua belas.' },
+  { src: '/images/support/pic13.webp', caption: 'Isi caption foto ketiga belas.' },
+  { src: '/images/support/pic14.webp', caption: 'Isi caption foto keempat belas.' },  
 ]
