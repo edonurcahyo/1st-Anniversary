@@ -246,7 +246,6 @@ export default function BookCover({ onUnlock, onBeforeUnlock }) {
               <div className="bk-spine">
                 <span className="bk-spine-rib" />
                 <span className="bk-spine-rib" />
-                <span className="bk-spine-rib" />
                 <span className="bk-spine-title">OUR STORY</span>
                 <span className="bk-spine-rib" />
                 <span className="bk-spine-rib" />

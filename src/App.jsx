@@ -23,11 +23,28 @@ export default function App() {
   const [currentTrack, setCurrentTrack] = useState(playlist[0])
   const audioRef = useRef(null)
 
-  const home = () => setView('home')
+  const navigate = (nextView) => {
+    if (nextView === view) return
+    window.history.pushState({ view: nextView }, '', `#${nextView}`)
+    setView(nextView)
+  }
+
+  const home = () => navigate('home')
 
   useEffect(() => {
     const timer = setTimeout(() => setLoading(false), 1700)
     return () => clearTimeout(timer)
+  }, [])
+
+  useEffect(() => {
+    window.history.replaceState({ view: 'cover' }, '', '#cover')
+
+    const handlePopState = (event) => {
+      setView(event.state?.view ?? 'cover')
+    }
+
+    window.addEventListener('popstate', handlePopState)
+    return () => window.removeEventListener('popstate', handlePopState)
   }, [])
 
   useLayoutEffect(() => {
@@ -37,7 +54,7 @@ export default function App() {
   // Dipanggil BookCover saat buku berhasil dibuka.
   // Catatan: play() sebaiknya dipicu dari event klik user agar tidak diblokir.
   const handleUnlock = async () => {
-    setView('home')
+    navigate('home')
     try {
       await audioRef.current?.play()
       setIsPlaying(true)
@@ -134,7 +151,7 @@ export default function App() {
               </header>
               <div className="home-page-content">
                 <CounterPage />
-                <MenuIcons go={setView} />
+                <MenuIcons go={navigate} />
               </div>
               <figure className="home-polaroid">
                 <span className="polaroid-tape" aria-hidden="true" />
@@ -144,7 +161,7 @@ export default function App() {
             </div>
           )}
           {view === 'letter' && <LetterPage back={home} />}
-          {view === 'album' && <MemoriesAlbum back={home} next={() => setView('support')} />}
+          {view === 'album' && <MemoriesAlbum back={home} next={() => navigate('support')} />}
           {view === 'reasons' && <ReasonsPage back={home} />}
           {view === 'playlist' && (
             <PlaylistPage
