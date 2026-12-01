@@ -6,7 +6,7 @@ Makasii banyakk yaa untuk waktu selama inii. nggak kerasa yaa, sudah satu tahun 
 
 Siapa sangka, dua anak SMP yang udah saling nyimpan perasaan yang sama, sama" punya gengsi yang besar, akhirnya selama 7 tahun berlalu dipertemukan lagi dalam cerita yang berbeda. setelah sekian lama, akhirnya pada 8 Desember 2025, kita berdua memberanikan diri untuk mengungkapkan perasaan yang selama ini kita simpan.
 
-Aku masih ingat bagaimana lucunya kita saat itu. bagaimana kita sama" malu, takut, dan bingung harus berkata apa. bahkan untuk sekadar memanggil satu sama lain dengan sebutan "sayang" saja rasanya begitu mendebarkan. tetapi dari hari itulah semuanya dimulai. hari ketika penantian panjang kita akhirnya menemukan jawabannya.
+Aku masih ingat bagaimana lucunya kita saat itu. bagaimana kita sama" malu, takut dan bingung harus berkata apa. bahkan untuk sekadar memanggil satu sama lain dengan sebutan "sayang" saja rasanya begitu mendebarkan. tetapi dari hari itulah semuanya dimulai. hari ketika penantian panjang kita akhirnya menemukan jawabannya.
 
 Makasii banyakk yaa sayangg, sudah hadir dalam hidupku. terimakasih sudah menjadi seseorang yang selalu memberikan perhatian, mengingatkanku untuk makan, menjaga kesehatan, berhati hati saat di jalan dan tidak terlalu memaksakan diri ketika sedang cape. mungkin bagimu itu hal sederhana, tapi bagiku perhatian" seperti itu punya arti yang begitu besar.
 
@@ -14,7 +14,7 @@ Aku tahu selama satu tahun ini mungkin belum semuanya berjalan sempurna. kita ma
 
 Aku juga mau minta maaf kalau selama ini masih banyak kekurangan. maaf kalau terkadang aku kurang peka, sulit mengungkapkan sesuatu atau belum bisa menjadi pasangan yang kamu harapkan. aku akan terus belajar untuk menjadi lebih baik, bukan hanya untuk diriku sendiri, tetapi juga untuk kita.
 
-Perjalanan kita mungkin sudah dimulai sejak 7 tahun yang lalu, tetapi bagiku satu tahun ini adalah salah satu bagian paling berharga dari perjalanan tersebut. dulu kita hanya bisa saling menyimpan rasa dari kejauhan, sekarang kita punya kesempatan untuk saling menemani, mendukung, dan menciptakan kenangan bersama.
+Perjalanan kita mungkin sudah dimulai sejak 7 tahun yang lalu, tetapi bagiku satu tahun ini adalah salah satu bagian paling berharga dari perjalanan tersebut. dulu kita hanya bisa saling menyimpan rasa dari kejauhan, sekarang kita punya kesempatan untuk saling menemani, mendukung dan menciptakan kenangan bersama.
 
 Semoga setelah satu tahun ini, masih ada banyak tahun berikutnya yang bisa kita rayakan. semoga kita bisa melihat satu sama lain meraih mimpi masing", saling menemani dalam keadaan sulit maupun bahagia dan terus menemukan alasan untuk memilih satu sama lain setiap harinya.
 
