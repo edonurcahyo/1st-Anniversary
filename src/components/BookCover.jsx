@@ -207,7 +207,7 @@ export default function BookCover({ onUnlock, onBeforeUnlock }) {
             <div className="bk-page-content">
               <span className="bk-silver-crest">✦ ◈ ✦</span>
               <p className="bk-page-script">{config.title}</p>
-              <span className="bk-page-sub">Kisah Cinta & Kenangan Kita</span>
+              <span className="bk-page-sub">Kisah & Kenangan Kita</span>
               <div className="bk-page-flourish">
                 <i></i>
                 <span>◈</span>
@@ -317,7 +317,7 @@ export default function BookCover({ onUnlock, onBeforeUnlock }) {
                 <div className="bk-header-group">
                   <span className="bk-volume-tag">SPECIAL EDITION • 1ST ANNIVERSARY</span>
                   <h1 className="bk-title">{config.title}</h1>
-                  <p className="bk-subtitle">Sebuah Cerita Cinta Abadi</p>
+                  <p className="bk-subtitle">Sebuah Cerita Yang Abadi</p>
                 </div>
 
                 {/* Decorative Divider */}
@@ -390,7 +390,7 @@ export default function BookCover({ onUnlock, onBeforeUnlock }) {
                       type="submit"
                       className={`bk-unlock-btn ${isUnlocking ? 'unlocking' : ''}`}
                       disabled={phase !== 'idle'}
-                      aria-label="Buka Cerita Cinta Kita"
+                      aria-label="Buka Cerita Kisah Kita"
                       whileHover={{ scale: 1.08 }}
                       whileTap={{ scale: 0.92 }}
                       animate={
@@ -453,7 +453,7 @@ export default function BookCover({ onUnlock, onBeforeUnlock }) {
                           initial={{ opacity: 0, scale: 0.9 }}
                           animate={{ opacity: 1, scale: 1 }}
                         >
-                          ✦ Terbuka dengan penuh cinta...
+                          ✦ Terbukaa kode sudah benarr...
                         </motion.p>
                       ) : (
                         <p className="bk-sub-instruction">Masukkan 6 angka</p>
