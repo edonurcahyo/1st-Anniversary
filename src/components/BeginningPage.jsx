@@ -6,7 +6,7 @@ const storyData = [
     title: 'Bab 1: Yang Terpendam Tujuh Tahun',
     paragraphs: [
       'Senin, 8 Desember 2025. Langit pagi itu masih gelap, tapi aku sudah sibuk bergulat dengan ponselku. Jam di layar baru menunjukkan pukul 04.09. Mataku perih karena begadang, tapi jantungku justru berdebar kencang.',
-      'Beberapa jam sebelumnya, tepatnya kemarin malam pukul 22:28 aku dan Alvi teman lamaku sejak SMP baru saja selesai membahas drakor yang direkomendasikan sama Alvi. Alvi mengaku stuck di episode 11 karena ga berani liat endingnya. Kembali ke pagi ini, percakapan ringan itu sebenarnya biasa saja, sampai tiba-tiba obrolan kami berbelok ke arah yang tak terduga.',
+      'Beberapa jam sebelumnya, tepatnya kemarin malam pukul 22:28 aku dan Alvi teman lamaku sejak SMP baru saja selesai membahas drakor yang direkomendasikan sama Alvi. Alvi mengaku stuck di episode 11 karena ga berani liat endingnya. Kembali ke pagi ini, percakapan ringan itu sebenarnya biasa saja, sampai tiba-tiba obrolan kami berbelok ke arah yang tak terduga dikarenakan banyaknya kesamaan yang kami miliki.',
       '“Apa jangan-jangan kita...” tulis Alvi di chat.',
       'Kalimat yang belum selesai itu langsung membuat jantungku seolah berhenti berdetak. Apa maksudnya? Apakah dia tahu? batinku panik. Aku mengetik balasan, mencoba mencari kejelasan, tapi juga takut jika dugaanku salah. Namun, jawaban Alvi justru membuat duniaku berputar.',
       '“kaloo aku sii yess, tapi gatauu kaloo kamuu doo?”',
