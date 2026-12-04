@@ -9,9 +9,10 @@ export const defaultDates = [
   { id: 5, title: 'Jogging Date', date: 'Rabu, 21 Juni 2026', done: true },
   { id: 6, title: 'Buka Puasa Bareng', date: 'Kamis, 12 November 2026', done: true },
   { id: 7, title: 'Photobooth', date: 'Kamis, 26 November 2026 ', done: true },
-  { id: 8, title: 'GYM Date?', date: 'Belum dijadwalkan', done: false },
-  { id: 9, title: 'Ke Malang?', date: 'Belum dijadwalkan', done: false },
-  { id: 10, title: 'Naik Gunung?', date: 'Belum dijadwalkan', done: false },
+  { id: 8, title: 'PS Date?', date: 'Belum dijadwalkan', done: false },
+  { id: 9, title: 'GYM Date?', date: 'Belum dijadwalkan', done: false },
+  { id: 10, title: 'Ke Malang?', date: 'Belum dijadwalkan', done: false },
+  { id: 11, title: 'Naik Gunung?', date: 'Belum dijadwalkan', done: false },
 ]
 
 export default function DatingList({ back }) {
